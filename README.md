@@ -16,6 +16,7 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 - [Cartographie et SIG](#cartographie-et-sig)
 - [Guides et références](#guides-et-références)
 - [Normes et réglementation](#normes-et-réglementation)
+- [Labels et certifications](#labels-et-certifications)
 - [Financement et aides](#financement-et-aides)
 - [Annonces et portails](#annonces-et-portails)
 - [Diagnostics immobiliers](#diagnostics-immobiliers)
@@ -39,8 +40,11 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Simulateur DPE](https://www.dpe.info/) | Estimation du diagnostic de performance énergétique | ✅ |
 | [Calcul taxe d'aménagement](https://www.cohesion-territoires.gouv.fr/taxe-damenagement) | Simulateur officiel de la taxe d'aménagement | ✅ |
 | [Simulateur capacité d'emprunt - Meilleurtaux](https://www.meilleurtaux.com/credit-immobilier/simulation-de-pret-immobilier/calcul-de-mensualites.html) | Calculateur de mensualités et capacité d'emprunt | ✅ |
+| [Simulateur Pretto](https://www.pretto.fr/simulation-pret-immobilier/) | Simulation prêt immobilier avec offres de banques partenaires | ✅ |
+| [Simulateur CAFPI](https://www.cafpi.fr/votre-projet/calculer-mon-pret-immobilier) | Calcul de capacité d'emprunt et offres de prêt | ✅ |
 | [Simulateur plus-value immobilière](https://www.service-public.fr/simulateur/calcul/plus-value-immobiliere) | Calcul officiel de la plus-value à la revente | ✅ |
 | [Simulateur Pinel / Denormandie](https://www.impots.gouv.fr/particulier/les-reductions-et-credits-dimpots-au-titre-de-linvestissement-immobilier) | Dispositifs de défiscalisation immobilière | ✅ |
+| [Simulateur taxe foncière](https://www.impots.gouv.fr/particulier/calcul-de-la-taxe-fonciere) | Estimation de la taxe foncière annuelle | ✅ |
 
 ## Données ouvertes
 
@@ -74,6 +78,9 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [API Carto - Urbanisme](https://api.gouv.fr/les-api/api-carto-gpu) | Zonage PLU, servitudes d'utilité publique | Gratuit |
 | [API BAN (Base Adresse Nationale)](https://api-adresse.data.gouv.fr/search/) | Autocomplétion, géocodage, reverse geocoding | Gratuit |
 | [API France Rénov'](https://france-renov.gouv.fr/) | Aides à la rénovation énergétique | Gratuit |
+| [API ENEDIS Open Data](https://data.enedis.fr/) | Données de consommation électrique anonymisées | Gratuit |
+| [API GRDF Open Data](https://opendata.grdf.fr/) | Données de consommation gaz | Gratuit |
+| [API SIRENE](https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/item-info.jag?name=Sirene&version=V3.11) | Identification des entreprises (constructeurs, artisans) | Gratuit |
 
 ## Cartographie et SIG
 
@@ -111,6 +118,22 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Loi Climat et Résilience (2021)** — Interdiction progressive de location des passoires thermiques (DPE F et G)
 - **Audit énergétique obligatoire** — Depuis avril 2023 pour la vente de logements classés F ou G
 - **ZAN (Zéro Artificialisation Nette)** — Objectif de réduction de moitié de la consommation foncière d'ici 2031
+- **CSTB** — [Centre Scientifique et Technique du Bâtiment](https://www.cstb.fr/), évaluations techniques et certifications
+- **AQC** — [Agence Qualité Construction](https://qualiteconstruction.com/), prévention des désordres dans le bâtiment
+
+## Labels et certifications
+
+| Label / Certification | Description |
+|---|---|
+| [Qualibat](https://www.qualibat.com/) | Qualifications professionnelles des entreprises du bâtiment |
+| [RGE (Reconnu Garant de l'Environnement)](https://www.faire.gouv.fr/trouver-un-professionnel) | Label requis pour bénéficier des aides à la rénovation énergétique |
+| [NF Habitat / NF Habitat HQE](https://www.cerqual.fr/) | Certification qualité logement (Cerqual) |
+| [Effinergie](https://www.effinergie.org/) | Labels haute performance énergétique (BBC, BEPOS) |
+| [BiodiverCity](https://www.biodivercity.fr/) | Label biodiversité pour les bâtiments |
+| [BREEAM France](https://www.breeam.fr/) | Certification environnementale internationale |
+| [HQE Bâtiment Durable](https://www.hqegbc.org/) | Démarche Haute Qualité Environnementale |
+| [Acermi](https://www.acermi.com/) | Certification des isolants thermiques |
+| [Maison Passive France](https://www.lamaisonpassive.fr/) | Label Passivhaus |
 
 ## Financement et aides
 
@@ -162,6 +185,9 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Sweet Home 3D](https://www.sweethome3d.com/fr/) | Aménagement intérieur 3D gratuit | Particuliers |
 | [Kozikaza](https://www.kozikaza.com/) | Plan 3D maison en ligne gratuit | Particuliers |
 | [SketchUp](https://www.sketchup.com/fr) | Modélisation 3D accessible | Tous publics |
+| [HomeByMe](https://home.by.me/fr/) | Plan 3D maison gratuit (3DS) | Particuliers |
+| [Cedreo](https://cedreo.com/fr/) | Logiciel de plan 3D pour constructeurs | Pros |
+| [Polantis](https://www.polantis.com/) | Bibliothèque 3D de produits du bâtiment (BIM) | Architectes, BET |
 
 ## Communautés
 
