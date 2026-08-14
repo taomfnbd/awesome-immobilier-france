@@ -107,6 +107,9 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Guide étude de sol G2](https://www.qualite-logement.org/) | Qualité Construction | Obligations depuis la loi ELAN |
 | [Garanties constructeur](https://www.service-public.fr/particuliers/vosdroits/F2958) | Service-Public.fr | Garantie décennale, biennale, parfait achèvement |
 | [Véranda, extension, surélévation](https://www.service-public.fr/particuliers/vosdroits/F17578) | Service-Public.fr | Autorisations d'urbanisme pour agrandissement |
+| [Glossaire de la construction](https://simulateur-prix-construction-maison.fr/glossaire-construction-maison/) | Simulateur Construction | Définitions des termes techniques (CCMI, VRD, RE2020, G2…) |
+| [Coûts cachés d'une construction](https://simulateur-prix-construction-maison.fr/couts-caches-construction/) | Simulateur Construction | Frais annexes : notaire, viabilisation, taxes, dommages-ouvrage |
+| [Calcul des frais de notaire](https://www.notaires.fr/fr/immobilier-fiscalit%C3%A9/fiscalit%C3%A9-et-gestion-du-patrimoine/les-frais-dacquisition-dits-frais-de-notaire) | Notaires de France | Barème officiel des frais d'acquisition |
 
 ## Normes et réglementation
 
