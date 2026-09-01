@@ -93,6 +93,7 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Géorisques](https://www.georisques.gouv.fr/) | Cartographie des risques naturels et technologiques |
 | [InfoTerre (BRGM)](https://infoterre.brgm.fr/) | Géologie, hydrogéologie, cavités souterraines |
 | [PPRI Viewer](https://www.georisques.gouv.fr/risques/inondations/donnees) | Plans de prévention des risques d'inondation |
+| [Ville Idéale](https://villeideale.fr) | Comparateur des 34 841 communes françaises sur données publiques (DVF, Filosofi, GASPAR, Géorisques, Météo-France, DREES), classement personnalisable selon ses propres critères |
 
 ## Guides et références
 
