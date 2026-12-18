@@ -45,6 +45,7 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Simulateur plus-value immobilière](https://www.service-public.fr/simulateur/calcul/plus-value-immobiliere) | Calcul officiel de la plus-value à la revente | ✅ |
 | [Simulateur Pinel / Denormandie](https://www.impots.gouv.fr/particulier/les-reductions-et-credits-dimpots-au-titre-de-linvestissement-immobilier) | Dispositifs de défiscalisation immobilière | ✅ |
 | [Simulateur taxe foncière](https://www.impots.gouv.fr/particulier/calcul-de-la-taxe-fonciere) | Estimation de la taxe foncière annuelle | ✅ |
+| [Déclaration Foncier](https://declaration-foncier.fr/) | Simulation gratuite, sans compte, de la comparaison micro-foncier / régime réel pour propriétaires bailleurs en location nue (repères formulaires 2042 et 2044) | ✅ |
 
 ## Données ouvertes
 
