@@ -191,6 +191,7 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [HomeByMe](https://home.by.me/fr/) | Plan 3D maison gratuit (3DS) | Particuliers |
 | [Cedreo](https://cedreo.com/fr/) | Logiciel de plan 3D pour constructeurs | Pros |
 | [Polantis](https://www.polantis.com/) | Bibliothèque 3D de produits du bâtiment (BIM) | Architectes, BET |
+| [ImMarket](https://immarket.fr) | Logiciel immobilier pour marchands de biens et investisseurs (offre gratuite) | Pros, investisseurs |
 
 ## Communautés
 
