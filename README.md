@@ -45,6 +45,7 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Simulateur plus-value immobilière](https://www.service-public.fr/simulateur/calcul/plus-value-immobiliere) | Calcul officiel de la plus-value à la revente | ✅ |
 | [Simulateur Pinel / Denormandie](https://www.impots.gouv.fr/particulier/les-reductions-et-credits-dimpots-au-titre-de-linvestissement-immobilier) | Dispositifs de défiscalisation immobilière | ✅ |
 | [Simulateur taxe foncière](https://www.impots.gouv.fr/particulier/calcul-de-la-taxe-fonciere) | Estimation de la taxe foncière annuelle | ✅ |
+| [energie-batiment-fr](https://github.com/joseph262626/energie-batiment-fr) | Bibliothèque Python et serveur MCP : décret tertiaire, décret BACS, déstratification CEE (BAT-TH-142), DPE locatif, échéances réglementaires | ✅ |
 
 ## Données ouvertes
 
@@ -64,6 +65,7 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [RPG - Registre Parcellaire Graphique](https://www.data.gouv.fr/fr/datasets/registre-parcellaire-graphique-rpg/) | Parcellaire agricole (utile pour terrains) | GeoJSON |
 | [Plan cadastral informatisé (PCI)](https://cadastre.data.gouv.fr/datasets/plan-cadastral-informatise) | Parcelles, sections, bâtiments | GeoJSON, DXF |
 | [Géorisques](https://www.georisques.gouv.fr/) | Risques naturels et technologiques par parcelle | API, carte |
+| [Indice BEE du coût du chauffage (mensuel)](https://www.data.gouv.fr/datasets/indice-bee-du-cout-du-chauffage-mensuel) | Indice mensuel du coût du chauffage par énergie (pompe à chaleur, gaz, fioul, granulés, électricité), Licence Ouverte 2.0 | CSV |
 
 ## API et services
 
@@ -112,7 +114,6 @@ Contributions bienvenues ! Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Calcul des frais de notaire](https://www.notaires.fr/fr/immobilier-fiscalit%C3%A9/fiscalit%C3%A9-et-gestion-du-patrimoine/les-frais-dacquisition-dits-frais-de-notaire) | Notaires de France | Barème officiel des frais d'acquisition |
 
 ## Normes et réglementation
-
 - **RE2020** — Réglementation Environnementale 2020, obligatoire depuis janvier 2022 pour les maisons individuelles
 - **NF DTU** — Normes de mise en œuvre des ouvrages de bâtiment ([liste AFNOR](https://www.boutique.afnor.org/))
 - **Eurocodes** — Normes européennes de calcul des structures
